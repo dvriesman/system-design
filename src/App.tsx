@@ -13,6 +13,7 @@ import MfaPattern from './pages/MfaPattern'
 import OAuthPattern from './pages/OAuthPattern'
 import OutboxPattern from './pages/OutboxPattern'
 import PayLaterPattern from './pages/PayLaterPattern'
+import PolicyPattern from './pages/PolicyPattern'
 import SagaPattern from './pages/SagaPattern'
 import SessionsPattern from './pages/SessionsPattern'
 import ShardingPattern from './pages/ShardingPattern'
@@ -33,6 +34,7 @@ const PAGES: Record<string, ComponentType> = {
   'multi-factor-authentication': MfaPattern,
   'step-up-authentication': StepUpPattern,
   'rbac-abac-rebac': AuthzModelsPattern,
+  'policy-enforcement': PolicyPattern,
   'pay-later-checkout': PayLaterPattern,
   'merchant-integration-auth': MerchantAuthPattern,
 }

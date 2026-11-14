@@ -82,7 +82,7 @@ export const CATEGORIES: Category[] = [
     question: 'Once you know who it is, what may they do?',
     blurb: 'Roles, attributes and relationships, and keeping decisions fresh and enforced everywhere.',
     icon: 'lock',
-    planned: ['Policy Decision Points', 'Permission Caching', 'Multi-Tenant Isolation', 'Delegated Access', 'Maker-Checker Approvals'],
+    planned: ['Permission Caching', 'Multi-Tenant Isolation', 'Delegated Access', 'Maker-Checker Approvals'],
   },
   {
     id: 'architectures',
@@ -240,6 +240,18 @@ export const GUIDES: Guide[] = [
     added: '2026-11-09',
   },
   {
+    slug: 'policy-enforcement',
+    title: 'Policy Enforcement and Decision Points',
+    summary: 'Write a rule once, evaluate it beside every service with OPA, and know it is live everywhere.',
+    problem: 'A permission rule changed, and one screen still uses the old one',
+    category: 'authz',
+    kind: 'debugger',
+    qualities: ['security', 'reliability', 'performance'],
+    related: ['rbac-abac-rebac', 'step-up-authentication', 'circuit-breaker'],
+    keywords: 'opa open policy agent rego pdp pep pip pap sidecar centralized embedded policy as code bundle decision log envoy authzen xacml',
+    added: '2026-11-13',
+  },
+  {
     slug: 'pay-later-checkout',
     title: 'Pay-Later Checkout',
     summary: 'A buy-now-pay-later network end to end, reshaped by volume, latency, availability and features.',
@@ -276,7 +288,7 @@ export const LEARNING_PATHS: { id: string; title: string; text: string; slugs: s
     id: 'identity',
     title: 'Identity, end to end',
     text: 'How a request proves who it is, how apps act for users, and how access is decided.',
-    slugs: ['sessions-vs-jwts', 'multi-factor-authentication', 'oauth-pkce', 'oauth-grant-types', 'step-up-authentication', 'rbac-abac-rebac'],
+    slugs: ['sessions-vs-jwts', 'multi-factor-authentication', 'oauth-pkce', 'oauth-grant-types', 'step-up-authentication', 'rbac-abac-rebac', 'policy-enforcement'],
   },
   {
     id: 'system',

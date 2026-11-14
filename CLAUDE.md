@@ -298,7 +298,7 @@ Authentication (who are you?):
 Authorization (what are you allowed to do?):
 
 - [x] RBAC vs ABAC vs ReBAC
-- [ ] Policy Enforcement + Decision Points (centralized vs embedded)
+- [x] Policy Enforcement + Decision Points (centralized vs embedded, with OPA as the concrete example)
 - [ ] Permission Caching + Revocation Propagation
 - [ ] Multi-Tenant Isolation (row-level security)
 - [ ] Delegated Access (scopes, token exchange, acting on behalf of a user)
